@@ -1,0 +1,274 @@
+body {
+    background-color: #fff880; 
+    margin: 0; 
+    font-family: Arial, Helvetica, sans-serif; 
+    color: #444; 
+}
+
+.restaurant-header {
+    text-align: center;
+    background: linear-gradient(to bottom, #ffe97f, #fff880);
+    padding: 20px 10px;
+    min-height: 220px;
+}
+
+.restaurant-header .logo {
+    width: 500px;
+    margin: 10px auto;
+    display: block;
+}
+
+.restaurant-header h1 {
+    font-family: Cambria, Georgia, serif;
+    font-size: 32px;
+    color: #d62828;
+    margin: 10px 0;
+}
+
+.restaurant-header p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 18px;
+    color: #444;
+}
+
+.navbar {
+    background-color: #d62828;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: 0;
+}
+
+.navbar li {
+    width: 120px;
+    text-align: center;
+    padding: 10px;
+    margin: 5px 15px;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+}
+
+.navbar li:hover {
+    background-color: #ffffff;
+    transform: scale(1.05);
+}
+
+.navbar li:hover a {
+    color: #d62828;
+}
+
+.tentang-kami {
+    text-align: center;
+    padding: 20px;
+}
+
+.tentang-kami h3 {
+    color: #d62828;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.tentang-kami p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto 10px;
+    line-height: 1.6;
+}
+
+.tentang-kami img.restaurant {
+    width: 500px;
+    height: 200px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.layanan-kami {
+    text-align: center;
+    padding: 20px;
+}
+
+.layanan-kami h3 {
+    color: #d62828;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.layanan-kami ul {
+    list-style-type: circle; 
+    text-align: left;
+    display: inline-block; 
+    margin: 10px auto;
+    padding: 10px;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.layanan-kami a {
+    color: #d62828;
+    text-decoration: none;
+    font-weight: bold;
+    transition:  0.2s ease-in-out;
+}
+
+.layanan-kami a:hover {
+    text-decoration: underline;
+    color: #444;
+}
+
+.menu {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.menu h3 {
+    color: #d62828;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.menu b {
+    color: #d62828;
+    font-size: 20px;
+}
+
+table {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fffbea;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+th {
+    background-color: khaki;
+    color: #333;
+    padding: 10px;
+    font-size: 18px;
+}
+
+td {
+    padding: 10px;
+    font-size: 16px;
+    color: #444;
+    vertical-align: middle;
+}
+
+table img {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.data-diri {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.data-diri h2 {
+    color: #d62828;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.data-diri h3 {
+    color: #d62828;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+form {
+    display: inline-block;
+    text-align: left;
+    background-color: #fffbea;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    max-width: 300px;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #d62828;
+    box-shadow: 0 0 5px rgba(214, 40, 40, 0.5);
+}
+
+input[type="submit"] {
+    background-color: #d62828;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+input[type="submit"]:hover {
+    background-color: #fff;
+    color: #d62828;
+    transform: scale(1.05);
+    border: 1px solid #d62828;
+}
+
+.kontak {
+    text-align: center;
+    padding: 30px 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+.kontak a {
+    color: #d62828;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease-in-out;
+}
+
+.kontak a:hover {
+    text-decoration: underline;
+    color: #444;
+}
+
+.footer-restaurant {
+    background-color: #d62828;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    margin-top: 40px;
+    box-shadow: 0 -3px 8px rgba(0,0,0,0.3);
+}
